@@ -1,0 +1,40 @@
+
+syntax = "proto3";
+package tables.material_post_payload;
+
+message MaterialPostPayload {
+  // Nested message for parts
+  message Part {
+    string part_id = 1;
+    string part_name = 2;
+    string description = 3;
+    string unit_of_measure = 4;
+    string quantity = 5; // decimal as string
+  }
+
+  // Top-level fields
+  string id = 1;
+  string item_number = 2;
+  string item_name = 3;
+
+  string supplier_facility = 4;
+  string supplier_name = 5;
+  string supplier_address = 6;
+
+  string order_number = 7;
+  string order_type = 8;
+
+  int32 order_start_date = 9; // DATE → days since epoch
+  int32 order_end_date = 10;  // DATE → days since epoch
+  string manufactured_quantity = 11; // decimal as string
+
+  repeated Part parts = 12;
+
+  string _source_system = 13;
+  string _payload_version = 14;
+  string _correlation_id = 15;
+
+  int64 _submitted_at = 16; // TIMESTAMP → microseconds since epoch
+  int64 _insert_ts = 17;    // optional, server-side
+  string _zerobus_msg_id = 18; // optional, server-side
+}

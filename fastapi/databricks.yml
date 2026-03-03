@@ -1,0 +1,19 @@
+
+bundle:
+  name: zerobus-station-bundle
+  databricks_cli_version: ">=0.250.0"
+
+resources:
+  apps:
+    zerobus_station_app:
+      name: zerobus-station-app
+      source_code_path: "."
+
+targets:
+  dev:
+    default: true
+    resources:
+      apps:
+        zerobus_station_app:
+          name: zerobus-station-app
+          source_code_path: "."

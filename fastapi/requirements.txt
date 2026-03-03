@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+protobuf
+httpx
+requests
+rich
+loguru
+grpcio>=1.60.0
+grpcio-tools>=1.60.0
+python-jose[cryptography]

@@ -1,0 +1,15 @@
+{
+  "databricks": {
+    "server_endpoint": "2697319985231537.zerobus.westeurope.azuredatabricks.net",
+    "workspace_id": "2697319985231537",
+    "workspace_url": "https://adb-2697319985231537.17.azuredatabricks.net"
+  },
+  "tables": {
+    "material_post_payload": {
+      "table_name": "matcor_development_silver.landing.l1__material_post_payload",
+      "proto_module": "tables.material_post_payload.schema_pb2",
+      "message_name": "MaterialPostPayload",
+      "encoding": "protobuf"
+    }
+  }
+}

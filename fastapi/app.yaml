@@ -1,0 +1,14 @@
+
+schema: "1.0"
+
+# Your app name (must match the Databricks app name)
+name: fastapi-zerobus
+
+# Command Databricks will run to start your app
+command:
+  - uvicorn
+  - app:app
+  - --host
+  - 0.0.0.0
+  - --port
+  - "8000"
